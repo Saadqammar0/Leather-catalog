@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puffer Vests Catalog</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f4f1ea;
+      color: #2c221e;
+      padding: 32px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    nav a {
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      border: 1px solid #d8cfc2;
+      color: #3e2723;
+      background-color: #ffffff;
+      transition: all 0.2s ease;
+    }
+
+    nav a.active {
+      background-color: #3e2723;
+      color: #ffffff;
+      border-color: #3e2723;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+      border-bottom: 2px solid #d8cfc2;
+      padding-bottom: 18px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 1px;
+      color: #3e2723;
+      text-transform: uppercase;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      color: #6d5c54;
+      margin-top: 6px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(44, 34, 30, 0.08);
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #e6dfd5;
+    }
+
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: contain;
+      background-color: #ffffff;
+      padding: 12px;
+      display: block;
+      border-bottom: 1px solid #f0ebe3;
+    }
+
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .item-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #8d6e63;
+      margin-bottom: 4px;
+    }
+
+    .item-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #2c221e;
+    }
+
+    .item-desc {
+      font-size: 0.9rem;
+      color: #5d504a;
+      line-height: 1.45;
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+
+    .price-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px dashed #e0d7cb;
+    }
+
+    .price {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #3e2723;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      background-color: #efebe9;
+      color: #4e342e;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <nav>
+      <a href="index.html">Leather Collection</a>
+      <a href="vests.html" class="active">Puffer Vests</a>
+    </nav>
+
+    <header>
+      <h1>Quilted Puffer Vests</h1>
+      <p>DM to order &bull; Lightweight warmth for everyday layering</p>
+    </header>
+
+    <div class="grid">
+
+      <!-- VEST 1 -->
+      <div class="card">
+        <img src="VESTS/1.jpg.jpeg" alt="Camel Tan Quilted Puffer Vest" />
+        <div class="card-body">
+          <span class="item-tag">Code: #VST-01</span>
+          <h2 class="item-title">Camel Tan Contrast-Trim Puffer Vest</h2>
+          <p class="item-desc">Warm camel-brown quilted gilet featuring cream piping along the stand collar, front zipper, and side welt pockets for a clean, sharp finish.</p>
+          <div class="price-box">
+            <span class="price">Rs. 3,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- VEST 2 -->
+      <div class="card">
+        <img src="VESTS/WhatsApp Image 2026-12-02 at 9.37.56 PM.jpeg" alt="Ash Grey Quilted Puffer Vest" />
+        <div class="card-body">
+          <span class="item-tag">Code: #VST-02</span>
+          <h2 class="item-title">Ash Grey & Maroon-Zip Quilted Vest</h2>
+          <p class="item-desc">Lightweight light-grey padded bodywarmer accented with a contrasting burgundy front zipper, high mock neck, and side hand pockets.</p>
+          <div class="price-box">
+            <span class="price">Rs. 3,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- VEST 3 -->
+      <div class="card">
+        <img src="VESTS/WhatsApp Image 2026-12-02 at 9.38.13 PM.jpeg" alt="Burgundy Maroon Quilted Puffer Vest" />
+        <div class="card-body">
+          <span class="item-tag">Code: #VST-03</span>
+          <h2 class="item-title">Burgundy Maroon Piped Puffer Gilet</h2>
+          <p class="item-desc">Rich wine-red quilted puffer vest detailed with subtle light-grey trim along the collar edge, full-zip front, and dual side pockets.</p>
+          <div class="price-box">
+            <span class="price">Rs. 3,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- VEST 4 -->
+      <div class="card">
+        <img src="VESTS/WhatsApp Image 2026-12-02 at 9.38.26 PM.jpg" alt="Midnight Navy Quilted Puffer Vest" />
+        <div class="card-body">
+          <span class="item-tag">Code: #VST-04</span>
+          <h2 class="item-title">Midnight Navy Crimson-Trim Puffer Vest</h2>
+          <p class="item-desc">Classic dark navy insulated gilet featuring subtle red piping along the collar, zipper placket, and side pockets for versatile casual layering.</p>
+          <div class="price-box">
+            <span class="price">Rs. 3,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- VEST 5 -->
+      <div class="card">
+        <img src="VESTS/WhatsApp Image 2026-12-02 at 9.38.38 PM.jpeg" alt="Charcoal Black Quilted Puffer Vest" />
+        <div class="card-body">
+          <span class="item-tag">Code: #VST-05</span>
+          <h2 class="item-title">Charcoal Black Red-Piped Puffer Vest</h2>
+          <p class="item-desc">Sleek charcoal-black padded sleeveless jacket with understated maroon trim at the zipper and pockets—easy to pair over hoodies or button-downs.</p>
+          <div class="price-box">
+            <span class="price">Rs. 3,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- VEST 6 -->
+      <div class="card">
+        <img src="VESTS/WhatsApp Image 2026-12-02 at 9.38.54 PM.jpg" alt="Digital Camo Quilted Puffer Vest" />
+        <div class="card-body">
+          <span class="item-tag">Code: #VST-06</span>
+          <h2 class="item-title">Forest Digital Camo Quilted Puffer Vest</h2>
+          <p class="item-desc">Statement woodland digital-camouflage padded vest with a stand-up collar, dark navy full-length zipper, and side slip pockets.</p>
+          <div class="price-box">
+            <span class="price">Rs. 3,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
