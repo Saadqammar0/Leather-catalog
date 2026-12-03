@@ -23,6 +23,31 @@
       margin: 0 auto;
     }
 
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    nav a {
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      border: 1px solid #d8cfc2;
+      color: #3e2723;
+      background-color: #ffffff;
+      transition: all 0.2s ease;
+    }
+
+    nav a.active {
+      background-color: #3e2723;
+      color: #ffffff;
+      border-color: #3e2723;
+    }
+
     header {
       text-align: center;
       margin-bottom: 32px;
@@ -59,7 +84,7 @@
       border: 1px solid #e6dfd5;
     }
 
-   .card img {
+    .card img {
       width: 100%;
       height: 300px;
       object-fit: contain;
@@ -90,6 +115,13 @@
       font-weight: 700;
       margin-bottom: 8px;
       color: #2c221e;
+    }
+
+    .item-size {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #6d5c54;
+      margin-bottom: 6px;
     }
 
     .item-desc {
@@ -127,6 +159,11 @@
 <body>
 
   <div class="container">
+    <nav>
+      <a href="index.html" class="active">Leather Collection</a>
+      <a href="vests.html">Puffer Vests</a>
+    </nav>
+
     <header>
       <h1>Leather Collection</h1>
       <p>DM to order &bull; Limited stock available</p>
@@ -139,7 +176,7 @@
         <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.49 PM.jpeg" alt="Leather Item 1" />
         <div class="card-body">
           <span class="item-tag">Code: #LTH-01</span>
-          <h2 class="item-title"> Classic Chestnut Leather Messenger Briefcase</h2>
+          <h2 class="item-title">Classic Chestnut Leather Messenger Briefcase</h2>
           <p class="item-desc">Full-grain rich brown leather laptop and document briefcase with dual push-lock clasps, top carry handle, and side D-rings for a shoulder strap.</p>
           <div class="price-box">
             <span class="price">Rs. 12,000</span>
@@ -182,7 +219,7 @@
         <div class="card-body">
           <span class="item-tag">Code: #LTH-04</span>
           <h2 class="item-title">Tailored Dark Brown Leather Blazer</h2>
-          <h4>Size: L</h4>
+          <div class="item-size">Size: L</div>
           <p class="item-desc">Single-breasted genuine leather blazer coat with classic notched lapels, front flap pockets, and a clean, structured silhouette.</p>
           <div class="price-box">
             <span class="price">Rs. 13,500</span>
@@ -219,14 +256,12 @@
         </div>
       </div>
 
-  
-
-      <!-- ITEM 8 -->
+      <!-- ITEM 7 -->
       <div class="card">
-        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.51 PM (2).jpeg" alt="Leather Item 8" />
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.51 PM (2).jpeg" alt="Leather Item 7" />
         <div class="card-body">
           <span class="item-tag">Code: #LTH-07</span>
-          <h2 class="item-title">Lace-Up Sleeve Black & Crimson Biker Jacket (Ladies) </h2>
+          <h2 class="item-title">Lace-Up Sleeve Black & Crimson Biker Jacket (Ladies)</h2>
           <p class="item-desc">Statement black leather moto jacket featuring red lapel trim, lace-up eyelet detailing down both sleeves, zippered cuffs, and a belted waist.</p>
           <div class="price-box">
             <span class="price">Rs. 14,000</span>
@@ -235,9 +270,9 @@
         </div>
       </div>
 
-      <!-- ITEM 9 -->
+      <!-- ITEM 8 -->
       <div class="card">
-        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.51 PM (3).jpeg" alt="Leather Item 9" />
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.51 PM (3).jpeg" alt="Leather Item 8" />
         <div class="card-body">
           <span class="item-tag">Code: #LTH-08</span>
           <h2 class="item-title">Ribbed-Shoulder Saddle Tan Moto Jacket</h2>
@@ -249,9 +284,9 @@
         </div>
       </div>
 
-      <!-- ITEM 10 -->
+      <!-- ITEM 9 -->
       <div class="card">
-        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.52 PM.jpeg" alt="Leather Item 10" />
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.52 PM.jpeg" alt="Leather Item 9" />
         <div class="card-body">
           <span class="item-tag">Code: #LTH-09</span>
           <h2 class="item-title">Minimalist Cognac Leather Vertical Crossbody Bag</h2>
