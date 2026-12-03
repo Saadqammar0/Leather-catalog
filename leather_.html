@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leather Goods Catalog</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f4f1ea;
+      color: #2c221e;
+      padding: 32px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+      border-bottom: 2px solid #d8cfc2;
+      padding-bottom: 18px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 1px;
+      color: #3e2723;
+      text-transform: uppercase;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      color: #6d5c54;
+      margin-top: 6px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(44, 34, 30, 0.08);
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #e6dfd5;
+    }
+
+   .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: contain;
+      background-color: #ffffff;
+      padding: 12px;
+      display: block;
+      border-bottom: 1px solid #f0ebe3;
+    }
+
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .item-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #8d6e63;
+      margin-bottom: 4px;
+    }
+
+    .item-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #2c221e;
+    }
+
+    .item-desc {
+      font-size: 0.9rem;
+      color: #5d504a;
+      line-height: 1.45;
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+
+    .price-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px dashed #e0d7cb;
+    }
+
+    .price {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #3e2723;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      background-color: #efebe9;
+      color: #4e342e;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Leather Collection</h1>
+      <p>DM to order &bull; Limited stock available</p>
+    </header>
+
+    <div class="grid">
+
+      <!-- ITEM 1 -->
+      <div class="card">
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.49 PM.jpeg" alt="Leather Item 1" />
+        <div class="card-body">
+          <span class="item-tag">Code: #LTH-01</span>
+          <h2 class="item-title"> Classic Chestnut Leather Messenger Briefcase</h2>
+          <p class="item-desc">Full-grain rich brown leather laptop and document briefcase with dual push-lock clasps, top carry handle, and side D-rings for a shoulder strap.</p>
+          <div class="price-box">
+            <span class="price">Rs. 12,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ITEM 2 -->
+      <div class="card">
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.49 PM (1).jpeg" alt="Leather Item 2" />
+        <div class="card-body">
+          <span class="item-tag">Code: #LTH-02</span>
+          <h2 class="item-title">Black Pebble-Grain Leather Briefcase</h2>
+          <p class="item-desc">Structured black textured leather attaché bag featuring a central silver lock clasp, dual front organizer pockets, and protective metal base studs.</p>
+          <div class="price-box">
+            <span class="price">Rs. 12,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ITEM 3 -->
+      <div class="card">
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.50 PM.jpeg" alt="Leather Item 3" />
+        <div class="card-body">
+          <span class="item-tag">Code: #LTH-03</span>
+          <h2 class="item-title">Multi-Pocket Utility Leather Vest</h2>
+          <p class="item-desc">Dark espresso genuine leather waistcoat with a full front zip, four button-flap cargo pockets, and dual zippered compartments for rugged everyday wear.</p>
+          <div class="price-box">
+            <span class="price">Rs. 13,500</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ITEM 4 -->
+      <div class="card">
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.50 PM (1).jpeg" alt="Leather Item 4" />
+        <div class="card-body">
+          <span class="item-tag">Code: #LTH-04</span>
+          <h2 class="item-title">Tailored Dark Brown Leather Blazer</h2>
+          <h4>Size: L</h4>
+          <p class="item-desc">Single-breasted genuine leather blazer coat with classic notched lapels, front flap pockets, and a clean, structured silhouette.</p>
+          <div class="price-box">
+            <span class="price">Rs. 13,500</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ITEM 5 -->
+      <div class="card">
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.50 PM (2).jpeg" alt="Leather Item 5" />
+        <div class="card-body">
+          <span class="item-tag">Code: #LTH-05</span>
+          <h2 class="item-title">Classic Tan Café Racer Leather Jacket</h2>
+          <p class="item-desc">Smooth cognac-brown moto jacket featuring a snap-tab mandarin collar, dual zippered chest pockets, and minimalist shoulder paneling.</p>
+          <div class="price-box">
+            <span class="price">Rs. 11,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ITEM 6 -->
+      <div class="card">
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.51 PM.jpeg" alt="Leather Item 6" />
+        <div class="card-body">
+          <span class="item-tag">Code: #LTH-06</span>
+          <h2 class="item-title">Vintage Distressed Rub-Off Moto Jacket</h2>
+          <p class="item-desc">Dark charcoal leather racer jacket with hand-rubbed brown seam accents, stand collar, and zippered chest and side pockets.</p>
+          <div class="price-box">
+            <span class="price">Rs. 12,500</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+  
+
+      <!-- ITEM 8 -->
+      <div class="card">
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.51 PM (2).jpeg" alt="Leather Item 8" />
+        <div class="card-body">
+          <span class="item-tag">Code: #LTH-08</span>
+          <h2 class="item-title">Lace-Up Sleeve Black & Crimson Biker Jacket (Ladies) </h2>
+          <p class="item-desc">Statement black leather moto jacket featuring red lapel trim, lace-up eyelet detailing down both sleeves, zippered cuffs, and a belted waist.</p>
+          <div class="price-box">
+            <span class="price">Rs. 14,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ITEM 9 -->
+      <div class="card">
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.51 PM (3).jpeg" alt="Leather Item 9" />
+        <div class="card-body">
+          <span class="item-tag">Code: #LTH-09</span>
+          <h2 class="item-title">Ribbed-Shoulder Saddle Tan Moto Jacket</h2>
+          <p class="item-desc">Warm saddle-tan genuine leather racer jacket with quilted rib stitching across the chest and shoulders, snap collar, and adjustable waist tabs.</p>
+          <div class="price-box">
+            <span class="price">Rs. 11,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ITEM 10 -->
+      <div class="card">
+        <img src="LEATHER/WhatsApp Image 2026-12-01 at 7.05.52 PM.jpeg" alt="Leather Item 10" />
+        <div class="card-body">
+          <span class="item-tag">Code: #LTH-10</span>
+          <h2 class="item-title">Minimalist Cognac Leather Vertical Crossbody Bag</h2>
+          <p class="item-desc">Smooth tan leather flap sling pouch with an adjustable strap and brushed silver swivel hardware—ideal for phones, wallets, and daily essentials.</p>
+          <div class="price-box">
+            <span class="price">Rs. 5,000</span>
+            <span class="badge">Available</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
